@@ -1,0 +1,43 @@
+spring:
+  application:
+    name: ai-freelance-marketplace
+  data:
+    mongodb:
+      uri: ${MONGO_URI:mongodb://localhost:27017/freelancemarketplace}
+      auto-index-creation: false
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    # [REQUIRED] YOUR GMAIL ADDRESS (e.g. workbridge@gmail.com)
+    username: ${SPRING_MAIL_USERNAME:INSERT_YOUR_GMAIL_HERE}
+    # [REQUIRED] YOUR GMAIL APP PASSWORD (16 characters, e.g. abcd efgh ijkl mnop)
+    password: ${SPRING_MAIL_PASSWORD:INSERT_YOUR_APP_PASSWORD_HERE}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+jwt:
+  secret: ${JWT_SECRET:supersecretkeyforthefreelancemarketplaceapplicationmustbeatleast256bitslong}
+  expiration: ${JWT_EXPIRATION_MS:86400000}
+
+server:
+  port: ${SPRING_LOCAL_PORT:8080}
+
+nano-banana:
+  api-key: ${NANO_BANANA_API_KEY:your_api_key_here}
+  api-url: ${NANO_BANANA_API_URL:https://api.nanobanana.ai/v1/images}
+
+
+ai-services:
+  recommendation-url: ${RECOMMENDATION_SERVICE_URL:http://127.0.0.1:5001}
+  prediction-url: ${PREDICTION_SERVICE_URL:http://127.0.0.1:5002}
+  sentiment-url: ${SENTIMENT_SERVICE_URL:http://127.0.0.1:5003}
+
+
+logging:
+  level:
+    root: INFO
+    com.aifreelance.marketplace: DEBUG

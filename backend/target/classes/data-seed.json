@@ -1,0 +1,34 @@
+[
+    {
+        "_id": "user1",
+        "email": "client@example.com",
+        "password": "$2a$10$wI5f6d7SjF/.m/n.k3gNzeF7aBw3y4c5d6e7f8g9h0i1j2k3l",
+        "firstName": "John",
+        "lastName": "Doe",
+        "role": "ROLE_CLIENT",
+        "isActive": true
+    },
+    {
+        "_id": "user2",
+        "email": "freelancer@example.com",
+        "password": "$2a$10$wI5f6d7SjF/.m/n.k3gNzeF7aBw3y4c5d6e7f8g9h0i1j2k3l",
+        "firstName": "Jane",
+        "lastName": "Smith",
+        "role": "ROLE_FREELANCER",
+        "isActive": true
+    },
+    {
+        "_id": "job1",
+        "clientId": "user1",
+        "title": "Build a React Frontend",
+        "description": "Need a skilled React developer to build a modern dashboard with Vite and Tailwind.",
+        "category": "Web Development",
+        "requiredSkills": [
+            "React",
+            "TailwindCSS",
+            "Redux"
+        ],
+        "budget": 1500,
+        "status": "OPEN"
+    }
+]

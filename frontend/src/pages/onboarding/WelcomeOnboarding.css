@@ -1,0 +1,123 @@
+.welcome-onboarding-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    padding: 2rem;
+}
+
+.welcome-onboarding-container {
+    width: 100%;
+    max-width: 900px;
+    background: #ffffff;
+    border-radius: 20px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+}
+
+.welcome-image-wrapper {
+    flex: 1;
+    background-color: #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.welcome-image-wrapper img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.welcome-content {
+    flex: 1.2;
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.welcome-content h1 {
+    font-size: 2.5rem;
+    color: #0f172a;
+    margin-bottom: 1rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.welcome-content p {
+    color: #475569;
+    font-size: 1.125rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.user-name {
+    color: #1dbf73;
+    font-weight: 700;
+}
+
+.welcome-features {
+    margin-bottom: 3rem;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+    color: #334155;
+    font-weight: 500;
+}
+
+.feature-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #1dbf73;
+    border-radius: 50%;
+}
+
+.start-button {
+    background-color: #0f172a;
+    color: white;
+    border: none;
+    padding: 1.25rem;
+    border-radius: 12px;
+    font-size: 1.25rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.start-button:hover {
+    background-color: #1e293b;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+}
+
+.footer-note {
+    margin-top: 1.5rem;
+    font-size: 0.875rem !important;
+    color: #94a3b8 !important;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .welcome-onboarding-container {
+        flex-direction: column;
+    }
+
+    .welcome-image-wrapper {
+        display: none;
+    }
+
+    .welcome-content {
+        padding: 2.5rem;
+    }
+}

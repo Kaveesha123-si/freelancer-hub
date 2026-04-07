@@ -1,0 +1,59 @@
+.goals-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.goal-card {
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.25rem;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    background-color: #fff;
+    text-align: left;
+}
+
+.goal-card:hover {
+    border-color: #1dbf73;
+    background-color: #f8fafc;
+}
+
+.goal-card.selected {
+    border-color: #1dbf73;
+    background-color: #f0fdf4;
+}
+
+.goal-icon {
+    width: 48px;
+    height: 48px;
+    background-color: #f1f5f9;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #475569;
+    transition: all 0.2s;
+}
+
+.goal-card.selected .goal-icon {
+    background-color: #1dbf73;
+    color: white;
+}
+
+.goal-info h3 {
+    font-size: 1.1rem;
+    color: #0f172a;
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+}
+
+.goal-info p {
+    color: #64748b;
+    font-size: 0.9rem;
+    margin: 0 !important;
+}
