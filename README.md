@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Freelance Marketplace
 
 A full-stack AI-Driven Freelance Marketplace web application. This platform connects Clients and Freelancers, allowing them to post jobs, submit proposals, manage contracts, and utilize AI services.
@@ -39,3 +40,7 @@ pip install -r requirements.txt
 python app.py
 ```
 (Repeat for prediction and sentiment services)
+=======
+# freelancer-hub
+AI-driven freelance hiring platform with secure email OTP authentication and real-time chat. It uses machine learning to recommend freelancers and predict job success and budget.
+>>>>>>> b3fb2af6064e883879b70df19ce0d62009615d5f
